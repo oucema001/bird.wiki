@@ -1,4 +1,4 @@
-![](http://http://img15.hostingpics.net/pics/43021460pi.jpg)# Security as a network service 
+# Security as a network service 
 
 ## ALEOM TEAM:
 
